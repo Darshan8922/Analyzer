@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic[email]
+passlib
+python-jose
+sqlalchemy
+pytest
+requests
+streamlit
+fpdf2
+langgraph
+langchain-core
+langfuse
+pgvector
+psycopg2-binary
+langgraph-checkpoint-sqlite
